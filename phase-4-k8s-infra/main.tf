@@ -160,7 +160,7 @@ resource "azurerm_key_vault_secret" "db_user" {
 
 resource "azurerm_key_vault_secret" "db_password" {
   name         = "db-password"
-  value        = "n8n-password-123"
+  value        = "n8npassword123"
   key_vault_id = azurerm_key_vault.mercury_vault.id
 
   depends_on = [azurerm_role_assignment.kv_admin]
