@@ -12,4 +12,4 @@ patches:
         value: "efc496bc-5c3d-49c9-b8fa-1b34a44e2900"
       - op: replace
         path: /spec/parameters/tenantId
-        value: "d03d89c5-f2a2-4cf8-9388-a101ee940cc2"
+        value: "ec72283b-ab8c-4521-a497-1d058f73cdba"
